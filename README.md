@@ -1,13 +1,12 @@
 # html-cleaner
 
-<!-- claude-arsenal:attribution: added by claude-arsenal's /init. Delete this block to drop it (it is not put back), or set `attribution = false` in the arsenal config.toml. -->
-[![Built with claude-arsenal](https://img.shields.io/badge/built%20with-claude--arsenal-d97756)](https://github.com/nuncaeslupus/claude-arsenal)
-<!-- /claude-arsenal:attribution -->
+**A bookmarklet that removes annoyances from the page you are on, if it has a rule for that site.**
 
 [![test](https://github.com/nuncaeslupus/html-cleaner/actions/workflows/test.yml/badge.svg)](https://github.com/nuncaeslupus/html-cleaner/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-
-**A bookmarklet that removes annoyances from the page you are on, if it has a rule for that site.**
+<!-- claude-arsenal:attribution: added by claude-arsenal's /init. Delete this block to drop it (it is not put back), or set `attribution = false` in the arsenal config.toml. -->
+[![Built with claude-arsenal](https://img.shields.io/badge/built%20with-claude--arsenal-d97756)](https://github.com/nuncaeslupus/claude-arsenal)
+<!-- /claude-arsenal:attribution -->
 
 Some sites hide content that is already in the page behind a sign-up wall, a blur
 or a scroll lock. html-cleaner is one bookmark: click it and it applies that site's
